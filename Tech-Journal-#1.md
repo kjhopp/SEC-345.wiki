@@ -2,8 +2,11 @@
 Start your entry with a brief description of the RMF (Google search or reading the intro to the pdf is fine)
 ## RMF
 * Risk Management Framework (RMF) is a common information security framework that is used for the government and government contractors
-* The goals of RMF are to improve information security, strength processes of risk management, and encourage collaboration among federal agencies
-* 
+* The goals of RMF are to improve information security, strengthen processes of risk management, and encourage collaboration among federal agencies
+* Federal agencies implement RMF to achieve compliance with places such as the Federal Information Security Modernization Act (FISMA), and the Office of Management and Budget (OMB)
+
+
+
 Focus on Appendix E - Starts on Page 145 in pdf (or page 123 per doc numbering)
 Create an entry in your journal for each of the 7 steps
 Define the step in your own words
