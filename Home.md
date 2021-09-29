@@ -1,4 +1,4 @@
 ## "Non-Technical" Tech Journal for SEC-345 Information Assurance
 
-## Tech Journals:
-* #1
+## Entries:
+* [Tech Journal #1](https://github.com/kjhopp/SEC-345/wiki/Tech-Journal-%231)
