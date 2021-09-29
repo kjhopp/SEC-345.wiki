@@ -6,10 +6,10 @@ Start your entry with a brief description of the RMF (Google search or reading t
 * Federal agencies implement RMF to achieve compliance with places such as the Federal Information Security Modernization Act (FISMA), and the Office of Management and Budget (OMB)
 
 ## Risk Management Framework and Structure
-* **Prepare**
-* **Categorize**
-* **Select**
-* **Implement**
+* **Prepare** - ensure there is an established context and priority for the management of security and privacy risk
+* **Categorize** - categorize the system and information the system stores and processes based on their analysis of the impact caused by the incident's loss. 
+* **Select** - select the set of initial controls for the system and then customize the controls to an organization in order to minimize the risk to an acceptable level based on the risk assessment. 
+* **Implement** - 
 * **Assess**
 * **Authorize**
 * **Monitor**
