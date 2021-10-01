@@ -11,10 +11,5 @@ Start your entry with a brief description of the RMF (Google search or reading t
 * **Select** - select the set of initial controls for the system and then customize the controls to an organization in order to minimize the risk to an acceptable level based on the risk assessment. 
 * **Implement** - implement controls and then describe how the controls are put in place within the system and what the environment of the operation is.
 * **Assess** - assess the controls to see if the controls were implemented correctly and were giving the output they were supposed to give that fall under the security and privacy requirements 
-* **Authorize** - authorize a system or set of controls if the risk is acceptable to the organization, individuals, other organizations and its impact to the Nation. 
-* **Monitor** - 
-
-
-
-
-List/Describe (again in your own words) the general tasks covered in each of those steps
+* **Authorize** - authorize a system or set of controls if the risk is acceptable to the organization, individuals, other organizations, and its impact on the Nation. 
+* **Monitor** - monitor the controls and the system consistently and regularly to assess the control effectiveness, document any changes to the system or environment, conduct regular risk assessments and impact analyses and then report the security and privacy overall standing of the system.
