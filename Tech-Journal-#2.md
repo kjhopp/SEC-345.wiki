@@ -1,4 +1,19 @@
 This week's Google Slide Notes (Module 6)
 
+# Risk Management
+
+## Risk Management Strategies
+* Acceptance or Tolerance -- a decision made by the management of the cost-benefit analysis of possible safeguards and the determination that the cost of the countermeasures outweighs the possible cost of loss due to risk
+  * Ex: accepting social engineering and phishing will happen, not enough money or resources - so have to accept risk, use native OS anti-malware to save money
+* Avoidance -- the process of selecting the alternate options or activities that have a less associated risk than the most common option
+  * Ex: air-gapped networks, doing stuff on paper, sneaker-net, software platforms
+* Assignment or Transference -- places the cost of the loss that risk represents on another entity or organization, done through purchasing insurance or outsourcing is a way of transferring or assigning risk
+  * Cloud services - software, payment card providers and DDoS services like CloudFlare
+* Reduction or Mitigation -- the implementation of safeguards, controls and countermeasures that are mean tot reduce or eliminate vulnerabilities and block threats
+* Rejecting or Ignore
+
+
+
+
 Pages 540-552 from Chapter 17 in CompTIA Security + Study Guide (Chapple and Seidl:
 Objective 5.4 Summarize Risk Management Processes: from CompTIA Security + Certification Passport 
