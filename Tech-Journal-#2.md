@@ -1,5 +1,3 @@
-This week's Google Slide Notes (Module 6)
-
 # Risk Management
 
 ## Risk Management Strategies
@@ -11,7 +9,7 @@ This week's Google Slide Notes (Module 6)
   * Cloud services - software, payment card providers and DDoS services like CloudFlare
 * Reduction or Mitigation -- the implementation of safeguards, controls and countermeasures that are mean to reduce or eliminate vulnerabilities and block threats
   * Ex: Proactive Threat hunting, Firewalls, endpoint security, Web app firewall, Group Policies, Access Control, User Awareness, Policies/Procedures, Vulnerability Assessment/ Auditing
-* Rejecting or Ignore -- denying a risk that exists or hoping that it will never be found is not a valid response to risk, but a risk analysis should be conducted and then lead to a decision on the one which one of the other strategies should be made
+* Rejecting or Ignore -- denying a risk that exists or hoping that it will never be found is not a valid response to risk, but a risk analysis should be conducted and then lead to a decision on one which one of the other strategies should be made
   * Ex: 
 
 ## Making a Decision - Which Strategy?
@@ -21,12 +19,13 @@ This week's Google Slide Notes (Module 6)
   * 6 Major Steps
     * Inventory assets and assign an asset value (AV). 
     * Research each asset and produce a list of all possible threats to each individual asset. For each listed threat, calculate the EF and SLE.
-    * Exposure Factor: What percentage of asset will be lost
+    * Exposure Factor: What percentage of the asset will be lost
     * Single Loss Expectancy: How much $ for a single loss
-    * Perform a threat analysis to calculate the likelihood of each threat being realized within a single year— Annualized rate of occurrence (ARO).
+    * Perform a threat analysis to calculate the likelihood of each threat being realized within a single year — An annualized rate of occurrence (ARO).
     * Derive the overall loss potential per threat by calculating Annualized loss expectancy (ALE).
     * Research countermeasures for each threat, and then calculate the changes to ARO and ALE based on an applied countermeasure. 
     * Perform a cost-benefit analysis of each countermeasure for each threat for each asset. Select the most appropriate response to each threat.
+
 
 * Quantitative risk analysis -- assigns dollar values to the loss of an asset which results in probability percentages
   * Qualitative Risk Assessment - Risk Matrix: on a basic graph or chart
