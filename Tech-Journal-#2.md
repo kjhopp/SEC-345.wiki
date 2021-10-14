@@ -30,6 +30,7 @@
 * Quantitative risk analysis -- assigns dollar values to the loss of an asset which results in probability percentages
   * Qualitative Risk Assessment - Risk Matrix: on a basic graph or chart
 
+![image](https://user-images.githubusercontent.com/56058382/137231158-457d322c-e710-456d-89fc-a1878c95662e.png)
 
 
 
