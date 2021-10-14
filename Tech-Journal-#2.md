@@ -18,6 +18,16 @@ This week's Google Slide Notes (Module 6)
 * Use a risk assessment -- two types: qualitative and quantitative
 * Qualitative risk analysis -- situation and scenario-based than calculated. Threats are ranked on a scale to evaluate risk, costs and effects and not exact dollar figures
   * Qualitative Risk Assessment Techniques: brainstorming, delphi technique, storyboarding, focus groups, surveys, questionnaires, checklists, one-on-one meeting, interview
+  * 6 Major Steps
+    * Inventory assets and assign an asset value (AV). 
+    * Research each asset and produce a list of all possible threats to each individual asset. For each listed threat, calculate the EF and SLE.
+    * Exposure Factor: What percentage of asset will be lost
+    * Single Loss Expectancy: How much $ for a single loss
+    * Perform a threat analysis to calculate the likelihood of each threat being realized within a single year— Annualized rate of occurrence (ARO).
+    * Derive the overall loss potential per threat by calculating Annualized loss expectancy (ALE).
+    * Research countermeasures for each threat, and then calculate the changes to ARO and ALE based on an applied countermeasure. 
+    * Perform a cost-benefit analysis of each countermeasure for each threat for each asset. Select the most appropriate response to each threat.
+
 * Quantitative risk analysis -- assigns dollar values to the loss of an asset which results in probability percentages
   * Qualitative Risk Assessment - Risk Matrix: on a basic graph or chart
 
