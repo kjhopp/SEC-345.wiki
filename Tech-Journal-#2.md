@@ -16,7 +16,7 @@
 * Use a risk assessment -- two types: qualitative and quantitative
 * Qualitative risk analysis -- situation and scenario-based than calculated. Threats are ranked on a scale to evaluate risk, costs and effects and not exact dollar figures
   * Qualitative Risk Assessment Techniques: brainstorming, delphi technique, storyboarding, focus groups, surveys, questionnaires, checklists, one-on-one meeting, interview
-  * 6 Major Steps
+  * Major Steps
     * Inventory assets and assign an asset value (AV). 
     * Research each asset and produce a list of all possible threats to each individual asset. For each listed threat, calculate the EF and SLE.
     * Exposure Factor: What percentage of the asset will be lost
