@@ -9,8 +9,20 @@ This week's Google Slide Notes (Module 6)
   * Ex: air-gapped networks, doing stuff on paper, sneaker-net, software platforms
 * Assignment or Transference -- places the cost of the loss that risk represents on another entity or organization, done through purchasing insurance or outsourcing is a way of transferring or assigning risk
   * Cloud services - software, payment card providers and DDoS services like CloudFlare
-* Reduction or Mitigation -- the implementation of safeguards, controls and countermeasures that are mean tot reduce or eliminate vulnerabilities and block threats
-* Rejecting or Ignore
+* Reduction or Mitigation -- the implementation of safeguards, controls and countermeasures that are mean to reduce or eliminate vulnerabilities and block threats
+  * Ex: Proactive Threat hunting, Firewalls, endpoint security, Web app firewall, Group Policies, Access Control, User Awareness, Policies/Procedures, Vulnerability Assessment/ Auditing
+* Rejecting or Ignore -- denying a risk that exists or hoping that it will never be found is not a valid response to risk, but a risk analysis should be conducted and then lead to a decision on the one which one of the other strategies should be made
+  * Ex: 
+
+## Making a Decision - Which Strategy?
+* Use a risk assessment -- two types: qualitative and quantitative
+* Qualitative risk analysis -- situation and scenario-based than calculated. Threats are ranked on a scale to evaluate risk, costs and effects and not exact dollar figures
+  * Qualitative Risk Assessment Techniques: brainstorming, delphi technique, storyboarding, focus groups, surveys, questionnaires, checklists, one-on-one meeting, interview
+* Quantitative risk analysis -- assigns dollar values to the loss of an asset which results in probability percentages
+  * Qualitative Risk Assessment - Risk Matrix: on a basic graph or chart
+
+
+
 
 
 
