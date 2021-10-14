@@ -31,11 +31,3 @@
   * Qualitative Risk Assessment - Risk Matrix: on a basic graph or chart
 
 ![image](https://user-images.githubusercontent.com/56058382/137231158-457d322c-e710-456d-89fc-a1878c95662e.png)
-
-
-
-
-
-
-Pages 540-552 from Chapter 17 in CompTIA Security + Study Guide (Chapple and Seidl:
-Objective 5.4 Summarize Risk Management Processes: from CompTIA Security + Certification Passport 
