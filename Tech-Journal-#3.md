@@ -80,3 +80,33 @@
    * Expensive can take money away from other hospital funding
    * Increases overall complexity
 
+## GLBA and SOX
+* History and background of regulation (when, why (background, intentions), and who was responsible for getting it in place)
+   * GLAB is meant to appeal the Glass-Steagall Act of 1933 which said that commercial banks were not allowed to provide financial services such as insurance and invest services as a part of their businesses operation
+   * SOX was passed in 2002 and was in direct response to the financial scandal of the beginning of the 21st century with big companies
+* General description of the regulation
+   * GLBA requires companies that provide consumers with financial products or services such as loans, financial or investment advice, or insurance explain their information sharing practices to customers while safeguarding sensitive data
+   * SOX mandates certain practices in financial record keeping. The act improves auditing and public disclosure of accounting information to prevent fraud in finances to protect shareholders and employees
+* Who must comply with the regulation
+  * Anyone using financial services or providing them to others
+* Notes on the specific controls/requirements of the regulation
+  * GLBA 
+    * Companies must create a privacy policy and state how they collect private information
+    * 3 groups -- financial privacy rule, safeguard rules, and pretexting rule
+  * SOX
+    * Senior corporate officers must certify that the company's financial statement complies with SEC disclosure requirements
+    * CEO and CFO are responsible for reporting
+* The enforcement mechanisms and the penalties for non-compliance
+  * GLBA
+    * Enforced by FTC -- up to $100,000 per violation
+  * SOX
+    * Enforced by FTC -- up to $1 million fine and 10 years imprisonment
+* Notes on how hard/easy it is for organizations to comply and most challenging controls
+  * Complying can be difficult at times since there is a lot of laws to consider when running a company
+  * Also it puts a lot of pressure on the CEO and CFO
+* The benefits/value of the regulation
+  * Creates more financial transparency between the company and its shareholders
+  * SOX helps combat fraud and holds corporations accountable for fraudulent activities
+* The potential drawbacks/challenges/weaknesses of the regulation
+  * It can bring down a company even if only one or two people committed acts that violated SOX and GLBA
+  * Can be difficult to gain back reputation after the violation is found and reported
